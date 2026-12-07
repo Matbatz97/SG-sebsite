@@ -30,6 +30,9 @@ const SG = {
   // To remove a photo: delete its entry.
   // Order here = order on the website.
   gallery: [
+    { src: 'Projects/IMG_8933.jpeg',               alt: 'Northern Stone Quartz Worktops silver Ford Transit commercial van wrap, bonnet wrap and side graphics by StudioGraphic', label: 'Northern Stone Van Wrap', category: 'vehicle' },
+    { src: 'Projects/IMG_8923.jpeg',               alt: 'Plastering Solutions white Ford Transit van sign writing and commercial vehicle graphics by StudioGraphic', label: 'Plastering Solutions Van Graphics', category: 'vehicle' },
+    { src: 'Projects/IMG_8817.jpeg',               alt: 'Currock Tandoori Indian Takeaway Carlisle shopfront fascia sign, projecting sign and window graphics by StudioGraphic', label: 'Currock Tandoori Shopfront Signage', category: 'signage' },
     { src: 'Projects/IMG_8738.jpeg',               alt: 'GE Garden Services Cumbria Ford Transit Connect van wrap and tree graphics by StudioGraphic', label: 'GE Garden Services Van Wrap', category: 'vehicle' },
     { src: 'Projects/IMG_8762.jpg',                alt: 'Rewired Cumbria Ltd Solar, Battery Storage & Electrical commercial van wrap and graphics by StudioGraphic', label: 'Rewired Cumbria Van Wrap', category: 'vehicle' },
     { src: 'Projects/IMG_8794.jpeg',               alt: 'Mally Douglas Paving & Civils Contractors custom printed box trailer wrap by StudioGraphic', label: 'Mally Douglas Trailer Wrap', category: 'vehicle' },
