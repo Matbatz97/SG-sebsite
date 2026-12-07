@@ -387,8 +387,8 @@
     (function () {
       const el = document.getElementById('typingAccent');
       if (!el) return;
-      if (window.innerWidth < 768) { el.textContent = 'Unmissable.'; el.classList.add('typing-done'); return; }
-      const text = 'Unmissable.';
+      if (window.innerWidth < 768) { el.textContent = 'Built To Last.'; el.classList.add('typing-done'); return; }
+      const text = 'Built To Last.';
       const typeSpeed = 80;
       const deleteSpeed = 40;
       const pauseAfterType = 2000;
