@@ -30,6 +30,7 @@ const SG = {
   // To remove a photo: delete its entry.
   // Order here = order on the website.
   gallery: [
+    { src: 'Projects/IMG_8963.jpeg',               alt: 'DD Electrical Contractor grey Ford Transit Custom geometric orange and charcoal van wrap by StudioGraphic', label: 'DD Electrical Contractor Van Wrap', category: 'vehicle' },
     { src: 'Projects/IMG_8933.jpeg',               alt: 'Northern Stone Quartz Worktops silver Ford Transit commercial van wrap, bonnet wrap and side graphics by StudioGraphic', label: 'Northern Stone Van Wrap', category: 'vehicle' },
     { src: 'Projects/IMG_8923.jpeg',               alt: 'Plastering Solutions white Ford Transit van sign writing and commercial vehicle graphics by StudioGraphic', label: 'Plastering Solutions Van Graphics', category: 'vehicle' },
     { src: 'Projects/IMG_8817.jpeg',               alt: 'Currock Tandoori Indian Takeaway Carlisle shopfront fascia sign, projecting sign and window graphics by StudioGraphic', label: 'Currock Tandoori Shopfront Signage', category: 'signage' },
