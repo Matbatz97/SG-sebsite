@@ -340,7 +340,7 @@
     // ── Cookie banner ─────────────────────────────────────────────
     (function () {
       const banner = document.getElementById('cookieBanner');
-      if (localStorage.getItem('sg_cookies')) banner.classList.add('hidden');
+      if (banner && localStorage.getItem('sg_cookies')) banner.classList.add('hidden');
     })();
 
     function acceptCookies() {
@@ -356,6 +356,7 @@
     // ── Intro animation ───────────────────────────────────────────
     (function () {
       const intro = document.getElementById('intro');
+      if (!intro) return;
       const params = new URLSearchParams(window.location.search);
       if (params.get('gclid') || params.get('utm_source') === 'google') {
         intro.style.transition = 'none';
@@ -471,7 +472,8 @@
         });
       }, { threshold: 0.05 });
 
-      obs.observe(document.getElementById('services'));
+      const servicesSec = document.getElementById('services');
+      if (servicesSec) obs.observe(servicesSec);
     })();
 
     // ── Typing effect on Recent Projects heading ──────────────────
@@ -517,7 +519,8 @@
         });
       }, { threshold: 0.05 });
 
-      obs.observe(document.getElementById('gallery'));
+      const gallerySec = document.getElementById('gallery');
+      if (gallerySec) obs.observe(gallerySec);
     })();
 
     // ── Animated stat counters ────────────────────────────────────
@@ -609,7 +612,8 @@
         });
       }, { threshold: 0.05 });
 
-      obs.observe(document.getElementById('testimonials'));
+      const testSec = document.getElementById('testimonials');
+      if (testSec) obs.observe(testSec);
     })();
 
     // ── Gallery staggered reveal ──────────────────────────────────
@@ -622,6 +626,7 @@
       const lbClose   = document.getElementById('lightboxClose');
       const lbPrev    = document.getElementById('lightboxPrev');
       const lbNext    = document.getElementById('lightboxNext');
+      if (!lightbox || !lbImg || !lbClose || !lbPrev || !lbNext) return;
 
       let current = 0;
 

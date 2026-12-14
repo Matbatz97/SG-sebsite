@@ -2455,6 +2455,7 @@
       grid-template-columns: 1fr 1fr;
       gap: 16px;
       margin-top: 48px;
+      align-items: start;
     }
     .faq-item {
       background: rgba(255,255,255,0.03);
